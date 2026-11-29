@@ -1,4 +1,4 @@
-System Architecture Requirements: Hostel Maintenance And Facility Reporting App
+01-Architecture.md
 
 
 1. What This App Does:
